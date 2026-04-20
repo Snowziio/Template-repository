@@ -1,0 +1,20 @@
+name: CI
+
+# Minimal CI skeleton inherited from Template-repository.
+# Downstream projects should replace this with their actual lint/test pipeline.
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Repo bootstrapped
+        run: |
+          echo "Repository bootstrapped from Snowziio/Template-repository."
+          echo "Replace this workflow with your project's lint/test/deploy pipeline."
